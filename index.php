@@ -64,7 +64,7 @@
                 <div class="drawer-body">
                     <ul class="navbar-nav me-auto mb-5 md:mb-0">
                         <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+                            <a class="nav-link active" aria-current="page" href="index.php">Inicio</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="productos.php">Productos</a>
@@ -284,20 +284,37 @@
             </div>
         </section>
     </main>
-
+<div class="mt-5 overflow-hidden">
     <div class="row g-0" aria-hidden="true">
         <div class="col-4 bg-danger py-2"></div>
         <div class="col-4 bg-warning py-2"></div>
         <div class="col-4 bg-success py-2"></div>
     </div>
 
-    <footer class="bg-success text-center py-9" data-bs-theme="dark">
+    <footer class="bg-success fg-contrast-success py-4" style="color: var(--bs-success-contrast);">
         <div class="container">
-            <img src="img/logo.png" alt="Salvietti" width="64" height="64" class="mb-3">
-            <p class="small mb-5">Gaseosas de Bolivia</p>
+            <div class="row gy-3 align-items-center text-center md:text-start">
+                <div class="md:col-4 d-flex flex-column sm:flex-row align-items-center justify-content-center md:justify-content-start gap-2">
+                    <img src="img/logo.png" alt="Salvietti" width="48" height="48">
+                    <div>
+                        <div class="fw-bold">Salvietti</div>
+                        <div class="small">Gaseosas de Bolivia</div>
+                    </div>
+                </div>
+
+                <div class="md:col-5 small">
+                    <div><strong>Contacto:</strong> +591 71351166</div>
+                    <div><strong>Correo:</strong> salvietti@gmail.com.bo · Lun-Vie 08:00-18:00</div>
+                </div>
+
+                <div class="md:col-3 small text-center md:text-end">
+                    <div>&copy; <?= date('Y') ?> Salvietti</div>
+                    <div>Desarrollado por: <strong>Jonathan Gualberto Lopez Angel</strong></div>
+                </div>
+            </div>
         </div>
     </footer>
-
+</div>
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

@@ -8,6 +8,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet">
     <style>
     :root {
+        
         --bs-success-base: #166b34;
         --bs-success-bg: #166b34;
         --bs-success-bg-subtle: #dcefe3;
@@ -18,6 +19,7 @@
         --bs-success-focus-ring: color-mix(in oklch, #166b34 50%, white);
         --bs-success-contrast: #ffffff;
 
+        
         --bs-danger-base: #cf1a1f;
         --bs-danger-bg: #cf1a1f;
         --bs-danger-bg-subtle: #fbe0e1;
@@ -28,6 +30,7 @@
         --bs-danger-focus-ring: color-mix(in oklch, #cf1a1f 50%, white);
         --bs-danger-contrast: #ffffff;
 
+        
         --bs-warning-base: #fdc916;
         --bs-warning-bg: #fdc916;
         --bs-warning-bg-subtle: #fff4cc;
@@ -63,7 +66,7 @@
                             <a class="nav-link" href="index.php">Inicio</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="productos.html">Productos</a>
+                            <a class="nav-link active" aria-current="page" href="productos.php">Productos</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="inventario.php">Inventario</a>
@@ -76,7 +79,6 @@
     </nav>
 
     <main>
-
         <header class="bg-subtle-warning text-center py-12">
             <div class="container">
                 <h1 class="fs-4xl fw-bold fg-success">Nuestros productos</h1>
@@ -210,12 +212,27 @@
         <div class="col-4 bg-warning py-2"></div>
         <div class="col-4 bg-success py-2"></div>
     </div>
-
-    <footer class="bg-success text-center py-9" data-bs-theme="dark">
+<footer class="bg-success fg-contrast-success py-4" style="color: var(--bs-success-contrast);">
         <div class="container">
-            <img src="img/logo.png" alt="Salvietti" width="64" height="64" class="mb-3">
-            <p class="small mb-5">Gaseosas de Bolivia</p>
-            <hr>
+            <div class="row gy-3 align-items-center text-center md:text-start">
+                <div class="md:col-4 d-flex flex-column sm:flex-row align-items-center justify-content-center md:justify-content-start gap-2">
+                    <img src="img/logo.png" alt="Salvietti" width="48" height="48">
+                    <div>
+                        <div class="fw-bold">Salvietti</div>
+                        <div class="small">Gaseosas de Bolivia</div>
+                    </div>
+                </div>
+
+                <div class="md:col-5 small">
+                    <div><strong>Contacto:</strong> +591 71351166</div>
+                    <div><strong>Correo:</strong> salvietti@gmail.com.bo · Lun-Vie 08:00-18:00</div>
+                </div>
+
+                <div class="md:col-3 small text-center md:text-end">
+                    <div>&copy; <?= date('Y') ?> Salvietti</div>
+                    <div>Desarrollado por: <strong>Jonathan Gualberto Lopez Angel</strong></div>
+                </div>
+            </div>
         </div>
     </footer>
 
